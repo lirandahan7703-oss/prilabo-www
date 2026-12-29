@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prilabo – מערכת הזמנות סגורה לספקי מיתוג פרטי</title>
+<meta name="description" content="מערכת הזמנות סגורה לספקים שמוכרים במיתוג פרטי. הלקוחות העסקיים שלכם מצטרפים בשאלון, אתם מאשרים, והם מזמינים מקטלוג עם המחירים שנקבעו להם.">
+<link rel="canonical" href="https://www.prilabo.app/">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta property="og:title" content="Prilabo – מערכת הזמנות סגורה לספקי מיתוג פרטי">
+<meta property="og:description" content="מערכת הזמנות סגורה לספקים שמוכרים במיתוג פרטי. הלקוחות העסקיים שלכם מצטרפים בשאלון, אתם מאשרים, והם מזמינים מקטלוג עם המחירים שנקבעו להם.">
+<meta property="og:image" content="https://www.prilabo.app/prilabo-share.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.prilabo.app/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Prilabo – מערכת הזמנות סגורה לספקי מיתוג פרטי">
+<meta name="twitter:description" content="מערכת הזמנות סגורה לספקים שמוכרים במיתוג פרטי. הלקוחות העסקיים שלכם מצטרפים בשאלון, אתם מאשרים, והם מזמינים מקטלוג עם המחירים שנקבעו להם.">
+<meta name="twitter:image" content="https://www.prilabo.app/prilabo-share.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Prilabo","url":"https://www.prilabo.app/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"he","description":"מערכת הזמנות סגורה לספקים שמוכרים במיתוג פרטי."}
+</script>
+<script>
+  /* Motion is opt-in: the hidden-until-revealed state applies only when this class is set.
+     With "reduce motion", or if scripts do not run, every section is visible from the start. */
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("motion");
+  }
+</script>
+<style>
+  /* Fonts: spec section 8.3. SIL Open Font License 1.1. */
+  @font-face{font-family:'Frank Ruhl Libre';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/frank-ruhl-libre-hebrew-500-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+  @font-face{font-family:'Frank Ruhl Libre';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/frank-ruhl-libre-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-hebrew-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-hebrew-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-hebrew-hebrew-500-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-hebrew-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-hebrew-hebrew-600-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-hebrew-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  /* Digits at full height, as in the app. IBM Plex Sans, SIL Open Font License 1.1 */
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-digits-400-normal.woff2) format('woff2');unicode-range:U+0030-0039}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-digits-500-normal.woff2) format('woff2');unicode-range:U+0030-0039}
+  @font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-digits-600-normal.woff2) format('woff2');unicode-range:U+0030-0039}
+
+  :root {
+    /* Palette: spec section 8.2 */
+    --plum: #2B1230; --ink: #1F1A22; --ink-2: #5E5763; --paper: #FBFAF8; --white: #FFFFFF;
+    --soft: #F3EFEA; --line: #E3DCD5; --brass: #B48A5C; --gold: #E8C9A0;
+    /* Derived from the palette */
+    --gold-2: #F1DCBF; --plum-line: #4A2F50; --on-dark: #D9CDD7;
+    --display: "Frank Ruhl Libre", "Times New Roman", serif;
+    color-scheme: light;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  *, *::before, *::after { box-sizing: inherit; margin: 0; padding: 0; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); scroll-padding-bottom: 6rem; scroll-behavior: smooth; }
+  body {
+    background: var(--paper); color: var(--ink);
+    font-family: "IBM Plex Sans Hebrew", "Segoe UI", "Arial Hebrew", Arial, sans-serif;
+    font-size: 1rem; line-height: 1.6; direction: rtl; text-align: right; overflow-x: hidden;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  .wrap, .narrow { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+  h1, h2 { font-family: var(--display); font-weight: 500; text-wrap: balance; }
+  h2 { font-size: 1.75rem; line-height: 1.25; margin-bottom: 0.75rem; }
+  h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
+  @media (min-width: 800px) { h2 { font-size: 2.25rem; } h3 { font-size: 1.25rem; } }
+  .sub { color: var(--ink-2); font-size: 1.0625rem; max-width: 62ch; }
+  .dark { background: var(--plum); color: #fff; }
+  .dark .sub { color: var(--on-dark); }
+  .nowrap { white-space: nowrap; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  /* Buttons: spec section 8.4, radius 2px, no pills, no shadow */
+  .cta {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.75rem 1.75rem;
+    background: var(--gold); color: var(--plum); border: 0; border-radius: 2px;
+    text-decoration: none; font: inherit; font-weight: 600; transition: background-color 120ms ease;
+  }
+  .cta:hover { background: var(--gold-2); }
+  .cta:focus-visible, .ghost:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .ghost {
+    display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.5rem 1rem;
+    border: 1px solid var(--on-dark); border-radius: 2px; color: #fff; text-decoration: none;
+    font-size: 0.9375rem; font-weight: 500; transition: background-color 120ms ease;
+  }
+  .ghost:hover { background: var(--plum-line); }
+  @media (max-width: 560px) { .cta { width: 100%; } }
+
+  /* Label frame: crop marks at the corners, like a file ready for print */
+  .crop { position: relative; margin: 14px; }
+  .crop::before, .crop::after, .crop > .c::before, .crop > .c::after { content: ""; position: absolute; width: 18px; height: 18px; border: 0 solid var(--brass); pointer-events: none; }
+  .crop::before { top: -10px; right: -10px; border-top-width: 1px; border-right-width: 1px; }
+  .crop::after { top: -10px; left: -10px; border-top-width: 1px; border-left-width: 1px; }
+  .crop > .c::before { bottom: -10px; right: -10px; border-bottom-width: 1px; border-right-width: 1px; }
+  .crop > .c::after { bottom: -10px; left: -10px; border-bottom-width: 1px; border-left-width: 1px; }
+  .crop > .c { display: block; }
+  .crop img { border-radius: 2px; }
+
+  /* Top bar */
+  .top { padding-block: 1rem; }
+  .top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid var(--plum-line); padding-bottom: 1rem; flex-wrap: wrap; }
+  .topnav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; }
+  .login { color: #fff; min-height: 2.75rem; display: inline-flex; align-items: center; padding-inline: 0.5rem; font-size: 0.9375rem; font-weight: 500; text-underline-offset: 0.3rem; }
+  .login:focus-visible, .brand:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .skip { position: absolute; right: 1rem; top: -4rem; background: var(--white); color: var(--ink); padding: 0.75rem 1rem; z-index: 10; }
+  .skip:focus { top: 0.5rem; }
+  .brand { font-weight: 700; font-size: 1.5rem; color: var(--paper); text-decoration: none; font-family: "IBM Plex Sans Hebrew", Arial, sans-serif; }
+  .brand .dotless { position: relative; }
+  .brand .dotless::after { content: ""; position: absolute; left: 50%; top: 0.18em; width: 0.24em; height: 0.24em; border-radius: 50%; background: var(--gold); transform: translateX(-50%); }
+
+  /* Hero */
+  .hero { padding-block: 2.25rem 3rem; }
+  .hero .wrap { display: grid; gap: 2.5rem; }
+  h1 { font-size: 2.375rem; line-height: 1.15; color: #fff; } h1 span { display: inline-block; } .hero .lede { text-wrap: balance; }
+  .tagline { font-size: 1.25rem; line-height: 1.4; font-weight: 500; color: var(--gold); margin-bottom: 0.75rem; font-family: var(--display); text-wrap: balance; }
+  .lede { font-size: 1.0625rem; color: var(--on-dark); max-width: 46ch; margin-block: 1.25rem 1.75rem; }
+  .dark figcaption { color: var(--on-dark); }
+  .scene { margin-inline: -1.25rem; } .scene img { width: 100%; } .scene figcaption { padding-inline: 1.25rem; }
+  /* Narrow phones: keep the main button above the two floating buttons */
+  @media (max-width: 359px) {
+    .top { padding-block: 0.625rem; } .top .wrap { gap: 0.5rem; padding-bottom: 0.625rem; }
+    .topnav { gap: 0.25rem 0.5rem; } .topnav .login { padding-inline: 0.25rem; } .topnav .ghost { padding-inline: 0.625rem; }
+    .hero { padding-top: 1.25rem; } h1 { font-size: 1.875rem; } .hero .lede { font-size: 1rem; line-height: 1.5; }
+  }
+  @media (min-width: 960px) {
+    header.dark { position: relative; } .top { position: relative; z-index: 2; } .top .wrap { border-bottom-color: transparent; }
+    .hero { padding-block: 0; } .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4rem; align-items: center; min-height: min(43rem, 90vh); padding-block: 2rem 6rem; }
+    .scene { position: absolute; inset-block: 0; left: 0; width: 50%; margin: 0; } .scene picture, .scene img { display: block; width: 100%; height: 100%; } .scene img { object-fit: cover; object-position: 50% 30%; -webkit-mask-image: linear-gradient(to left, transparent, #000 9%); mask-image: linear-gradient(to left, transparent, #000 9%); }
+    .scene figcaption { position: absolute; left: 1.5rem; bottom: 1rem; margin: 0; }
+    h1 { font-size: 3rem; } .tagline { font-size: 1.375rem; }
+    .lede { font-size: 1.125rem; margin-block: 1.75rem 2.25rem; }
+  }
+
+  /* Entry sequence of the hero, once, on load. Only under html.motion. */
+  .motion .rv { opacity: 0; transition: opacity 500ms ease; }
+  .motion .rv.in { opacity: 1; }
+  .motion .rv.d1 { transition-delay: 100ms; } .motion .rv.d2 { transition-delay: 200ms; } .motion .rv.d3 { transition-delay: 300ms; }
+  @media (prefers-reduced-motion: reduce) {
+    .rv { opacity: 1 !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* Sections */
+  section { padding-block: 3.5rem; }
+  .tight-top { padding-top: 0; }
+  @media (min-width: 960px) { section { padding-block: 6rem; } .tight-top { padding-top: 0; } }
+  figcaption { margin-top: 1rem; font-size: 0.875rem; line-height: 1.5; color: var(--ink-2); }
+  .shot { background: var(--white); border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
+  .shot:has(+ .shot) { border-bottom: 0; }
+  .shot + .shot { border-top: 0; }
+
+  /* Today against Prilabo: one ruled table; on a phone each row stacks */
+  .cmp { width: 100%; border-collapse: collapse; margin-top: 2.5rem; text-align: right; }
+  .cmp th, .cmp td { padding: 1.25rem 0 1.25rem 2rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .cmp thead th, .cmp thead td { border-bottom: 1px solid var(--ink); font-weight: 600; padding-block: 0.75rem; }
+  .cmp tbody th { font-weight: 600; font-size: 1.125rem; width: 11rem; }
+  .cmp td[data-h="היום"] { color: var(--ink-2); width: 38%; }
+  .cmp b { font-weight: 600; display: block; margin-top: 0.25rem; }
+  .source { margin-top: 1.25rem; font-size: 0.875rem; color: var(--ink-2); max-width: 70ch; }
+  @media (max-width: 760px) {
+    .cmp, .cmp tbody, .cmp tr, .cmp th, .cmp td { display: block; width: auto; }
+    .cmp thead { display: none; }
+    .cmp { border-top: 1px solid var(--ink); margin-top: 1.75rem; }
+    .cmp tr { border-bottom: 1px solid var(--line); padding-block: 1.25rem; }
+    .cmp tbody th, .cmp td { border: 0; padding: 0; } .cmp tbody th { width: auto; }
+    .cmp td { margin-top: 0.625rem; } .cmp td[data-h="היום"] { width: auto; }
+    .cmp td::before { content: attr(data-h); display: block; font-size: 0.875rem; font-weight: 600; color: var(--ink); }
+  }
+
+  /* Steps */
+  .steps { list-style: none; counter-reset: s; border-top: 1px solid var(--line); margin-top: 2.5rem; }
+  .step { counter-increment: s; border-bottom: 1px solid var(--line); padding-block: 2rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .step-text { position: relative; padding-inline-start: 3rem; }
+  .step-text::before { content: counter(s); position: absolute; inset-inline-start: 0; top: -0.35rem; font-family: var(--display); font-weight: 500; font-size: 2.25rem; line-height: 1.1; color: var(--plum); }
+  .step-text h3 { margin-bottom: 0.5rem; }
+  .step-text p { color: var(--ink-2); max-width: 46ch; } .step-text p + p { margin-top: 0.75rem; }
+  /* Pictures of the screens, drawn in the page: sharp at every size. Real layout, texts and demo data of the app. */
+  .ui { overflow-wrap: anywhere; grid-template-columns: minmax(0, 1fr); background: var(--soft); border-radius: 2px; padding: clamp(1.25rem, 4vw, 2.75rem); display: grid; justify-items: center; align-content: center; font-size: 0.9375rem; line-height: 1.5; }
+  .ui .card { background: var(--white); border: 1px solid var(--line); border-radius: 2px; width: 100%; max-width: 25rem; padding: 1.25rem 1.375rem 1.375rem; display: grid; gap: 0.875rem; }
+  .ui .t { font-family: var(--display); font-weight: 500; font-size: 1.375rem; line-height: 1.3; }
+  .ui .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
+  .ui .mut { color: var(--ink-2); font-size: 0.875rem; } .ui strong { font-weight: 600; } .ui .num { direction: ltr; unicode-bidi: isolate; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ui .fld { display: grid; gap: 0.3125rem; } .ui .fld > b { font-weight: 500; } .ui .fld > i { font-style: normal; border: 1px solid #948D97; border-radius: 2px; padding: 0.5rem 0.75rem; }
+  .ui .b { display: block; text-align: center; border-radius: 2px; padding: 0.6875rem 1rem; font-weight: 600; background: #86663A; color: #fff; } .ui .b.p { background: var(--plum); } .ui .b.o { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px #948D97; }
+  .ui .ai { background: var(--soft); padding: 0.875rem 1rem; display: grid; gap: 0.5rem; } .ui .tag { justify-self: start; background: var(--white); border: 1px solid var(--line); border-radius: 2px; padding: 0.125rem 0.625rem; font-weight: 600; }
+  .ui .wait { color: #8A5300; font-weight: 500; } .ui .wait::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: currentColor; margin-inline-end: 0.375rem; }
+  .ui .cat { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(0.5rem, 1.5vw, 1rem); width: 100%; max-width: 38rem; }
+  .ui .prod { background: var(--white); border: 1px solid var(--line); border-radius: 2px; padding: clamp(0.5rem, 1.4vw, 1rem); display: grid; gap: 0.375rem; grid-template-rows: auto 1fr auto auto; text-align: center; }
+  .ui .prod { min-width: 0; } .ui .prod .num, .ui .sum .num { white-space: normal; } .ui .prod span.im { display: flex; justify-content: center; align-items: flex-end; min-width: 0; height: clamp(7.5rem, 19vw, 12.5rem); margin-bottom: 0.625rem; } .ui .prod img { height: 100%; width: 100%; object-fit: contain; object-position: 50% 100%; } .ui .prod img.wide { height: 62%; }
+  .ui .qty { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; border: 1px solid #948D97; border-radius: 2px; padding-block: 0.3125rem; margin-top: 0.25rem; }
+  .ui .sum { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; max-width: 38rem; background: var(--white); border: 1px solid var(--line); border-radius: 2px; margin-top: clamp(0.5rem, 1.5vw, 1rem); padding: 0.875rem 1.125rem; } .ui .sum b { font-weight: 600; font-size: 1.25rem; }
+  .ui.ov { justify-items: stretch; gap: 1rem; } .ui .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(0.5rem, 1.5vw, 1rem); } .ui .tile { background: var(--white); border: 1px solid var(--line); border-radius: 2px; padding: 0.875rem clamp(0.625rem, 1.6vw, 1.25rem); } .ui .tile b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(1.5rem, 3vw, 2.125rem); line-height: 1.2; }
+  .ui .debts { background: var(--white); border: 1px solid var(--line); border-radius: 2px; padding: 0.375rem clamp(0.75rem, 1.8vw, 1.375rem); } .ui .debts > span { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 0.25rem 1rem; padding-block: 0.8125rem; border-top: 1px solid var(--line); align-items: baseline; } .ui .debts > span:first-child { border-top: 0; } .ui .debts .num { font-weight: 600; text-align: left; } .ui .un { display: none; }
+  @media (max-width: 640px) { .ui .debts > span { grid-template-columns: minmax(0, 1fr) auto; } .ui .debts .num { grid-column: 2; grid-row: 1; } .ui .debts .hd { display: none !important; } .ui .un { display: inline; } .ui .debts > span:nth-child(2) { border-top: 0; } .ui .prod .mut { display: none; } .ui .sum .b { padding-inline: 0.875rem; } }
+  @media (min-width: 960px) {
+    .step { padding-block: 3.5rem; }
+    .step.has-fig { grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr); gap: 4rem; align-items: center; }
+    .step .ui { min-height: 28rem; }
+  }
+
+  /* Overview */
+  .mid-cta { margin-top: 2.5rem; }
+  .cta.plum { background: var(--plum); color: #fff; } .cta.plum:hover { background: var(--plum-line); } .cta.plum:focus-visible { outline-color: var(--plum); }
+  .overview-fig { margin-top: 2rem; }
+
+  /* Not */
+  .nots { list-style: none; display: grid; gap: 1.5rem 4rem; margin-top: 1.5rem; }
+  @media (min-width: 800px) { .nots { grid-template-columns: 1fr 1fr; } }
+  .nots li { border-top: 1px solid var(--line); padding-top: 1rem; }
+  .nots b { display: block; font-size: 1.125rem; font-weight: 600; }
+  .nots span { color: var(--ink-2); }
+
+  .soft { background: var(--soft); }
+  .soft .nots li { border-top-color: var(--ink); }
+  /* Questions */
+  .qa { margin-top: 2rem; border-top: 1px solid var(--line); }
+  .qa > div { border-bottom: 1px solid var(--line); padding-block: 1.25rem; }
+  .qa dt { font-weight: 600; font-size: 1.125rem; } .qa dd { color: var(--ink-2); max-width: 62ch; margin-top: 0.25rem; }
+  @media (min-width: 800px) { .qa > div { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: 3rem; } .qa dd { margin-top: 0; } }
+
+  /* Call to action */
+  .cta-sec .sub { margin-block: 0.75rem 1.75rem; }
+
+  footer { padding-block: 1.75rem 6rem; font-size: 0.875rem; color: var(--ink-2); }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; flex-wrap: wrap; }
+  footer a, footer button { color: inherit; text-underline-offset: 0.25rem; min-height: 2.75rem; display: inline-flex; align-items: center; }
+
+  /* Accessibility widget (bottom-left; the Botpress chat button sits bottom-right) */
+  .a11y-fab {
+    position: fixed; left: 1.5rem; bottom: 1.5rem; z-index: 2147483000;
+    width: 3.5rem; height: 3.5rem; border-radius: 50%; border: 2px solid var(--gold);
+    background: var(--plum); color: var(--gold); cursor: pointer; display: grid; place-items: center;
+    
+  }
+  .a11y-fab svg { width: 1.9rem; height: 1.9rem; }
+  .a11y-fab:focus-visible, .a11y-panel button:focus-visible { outline: 3px solid #fff; outline-offset: 0; box-shadow: 0 0 0 6px var(--plum); }
+  .a11y-panel {
+    position: fixed; left: 1.5rem; bottom: 6rem; z-index: 2147483000; width: min(18rem, calc(100vw - 3rem));
+    background: var(--white); color: var(--ink); border: 1px solid var(--line); border-radius: 2px;
+    padding: 1rem; font-size: 1rem; line-height: 1.4;
+    max-height: calc(100vh - 8rem); overflow-y: auto;
+  }
+  .a11y-panel[hidden] { display: none; }
+  .a11y-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem; }
+  .a11y-head h2 { font-size: 1.15rem; margin: 0; max-width: none; color: var(--ink); }
+  .a11y-close { background: none; border: 1px solid var(--line); border-radius: 2px; padding: 0.25rem 0.8rem; font: inherit; font-size: 0.9rem; color: var(--ink); cursor: pointer; }
+  .a11y-hint { font-size: 0.85rem; color: var(--ink-2); margin-bottom: 0.75rem; }
+  .a11y-tools { list-style: none; display: grid; gap: 0.5rem; }
+  .a11y-tools button {
+    width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+    font: inherit; font-weight: 500; text-align: right; color: var(--ink); background: var(--paper);
+    border: 1px solid var(--line); border-radius: 2px; padding: 0.6rem 0.8rem; cursor: pointer;
+  }
+  .a11y-tools button .st { font-size: 0.8rem; font-weight: 700; visibility: hidden; }
+  .a11y-tools button[aria-pressed="true"] { background: var(--plum); color: #fff; border-color: var(--plum); }
+  .a11y-tools button[aria-pressed="true"] .st { visibility: visible; color: var(--gold); }
+  .a11y-tools .a11y-reset { justify-content: center; background: var(--white); font-weight: 700; }
+  .a11y-view[hidden] { display: none; }
+  .a11y-panel h2:focus { outline: 2px solid var(--plum); outline-offset: 2px; }
+  .a11y-linkbtn { background: none; border: 0; padding: 0; font: inherit; font-weight: 500; color: var(--ink); text-decoration: underline; text-underline-offset: 0.25rem; cursor: pointer; }
+  .a11y-to-statement { margin-top: 0.9rem; }
+  .a11y-back { margin-bottom: 0.5rem; }
+  .a11y-statement h3 { font-size: 1rem; margin-top: 1rem; margin-bottom: 0.35rem; }
+  .a11y-statement ul { padding-inline-start: 1.1rem; display: grid; gap: 0.35rem; }
+  .a11y-statement p, .a11y-statement li { font-size: 0.95rem; }
+  .a11y-statement a { color: var(--ink); text-decoration: underline; }
+  .a11y-statement .note { display: block; margin-top: 0.9rem; color: var(--ink-2); font-size: 0.85rem; }
+
+  /* Phones: smaller button, close to the corner, so it covers less of the pictures */
+  @media (max-width: 700px) { .a11y-fab { width: 2.75rem; height: 2.75rem; left: 0.75rem; bottom: 1rem; } .a11y-fab svg { width: 1.5rem; height: 1.5rem; } .a11y-panel { left: 0.75rem; bottom: 4.5rem; } }
+
+  /* Tool: larger text */
+  html.a11y-big { font-size: 125%; }
+  /* Tool: high contrast */
+  html.a11y-contrast { --ink: #000; --ink-2: #1F1A22; --line: #6E6474; --on-dark: #fff; }
+  /* Tool: stop animations */
+  html.a11y-still .rv { opacity: 1; transform: none; transition: none; }
+  html.a11y-still { scroll-behavior: auto; }
+  /* Tool: highlight links */
+  html.a11y-links a { text-decoration: underline !important; text-decoration-thickness: 2px !important; text-underline-offset: 0.25rem; background: #FFF3B0 !important; color: #1F1A22 !important; outline: 2px solid #1F1A22; outline-offset: 2px; }
+  /* Tool: readable font */
+  html.a11y-font body, html.a11y-font button { font-family: Arial, "Segoe UI", sans-serif !important; letter-spacing: 0.02em; word-spacing: 0.1em; }
+  html.a11y-font body { line-height: 1.8; }
+
+  /* Footer button that opens the accessibility statement in the widget panel */
+  .footer-a11y { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 0.25rem; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="dark">
+  <div class="top">
+    <div class="wrap">
+      <a class="brand" href="#top"><span aria-hidden="true">Pr<span class="dotless">ı</span>labo</span><span class="sr-only">Prilabo</span></a>
+      <nav class="topnav" aria-label="ניווט ראשי">
+        <a class="login" href="https://prilabo.app/login">כניסה</a>
+        <a class="ghost" href="https://prilabo.app/demo">לתיאום הדגמה</a>
+      </nav>
+    </div>
+  </div>
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="tagline rv">מערכת הזמנות סגורה לספקי מיתוג פרטי</p>
+        <h1 class="rv"><span>הלקוחות שלכם</span> <span>מזמינים לבד,</span> <span>במחירים שקבעתם להם</span></h1>
+        <p class="lede rv d1">כל לקוח עסקי מצטרף בשאלון, ואתם מאשרים אותו בעצמכם. בקטלוג שלו הוא רואה את הלוגו שלו על האריזות.</p>
+        <div class="rv d2"><a class="cta" href="https://prilabo.app/demo">לתיאום הדגמה</a></div>
+      </div>
+      <figure class="scene">
+        <picture><source media="(max-width: 959px)" srcset="img/hero_m.webp" width="870" height="940"><img src="img/hero.webp" width="960" height="1080" fetchpriority="high" alt="שלוש אריזות קוסמטיקה עם הלוגו של אותו לקוח: בקבוק סרום בחזית, ומאחוריו בקבוק משאבה וצנצנת."></picture>
+        <figcaption>הדמיה: הלוגו של לקוח בדוי על האריזות.</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section id="problem">
+  <div class="wrap">
+    <h2>היום כל לקוח עובר דרך הטלפון</h2>
+    <p class="sub">Prilabo נבנתה לספקים שמדפיסים את הלוגו של הלקוח על המוצר. למשל ספק קוסמטיקה שמוכר לקליניקות, או ספק מוצרי שיער שמוכר למספרות.</p>
+    <table class="cmp">
+      <thead><tr><td></td><th scope="col">היום</th><th scope="col">עם Prilabo</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">לקוח חדש</th>
+          <td data-h="היום">שיחת הסבר על הליינים והמוצרים. כ-60 דקות.</td>
+          <td data-h="עם Prilabo">הלקוח ממלא שאלון. אתם קוראים סיכום AI, מדברים איתו בקצרה ומאשרים. <b>היעד: 5 דקות.</b></td></tr>
+        <tr><th scope="row">הזמנה חוזרת</th>
+          <td data-h="היום">רישום ידני, וחיפוש של קובץ הלוגו בהודעות ישנות. כ-5 דקות.</td>
+          <td data-h="עם Prilabo">הלקוח בוחר כמויות ושולח. ההזמנה מגיעה אליכם עם קובץ הלוגו. <b>היעד: 0 דקות רישום.</b></td></tr>
+        <tr><th scope="row">מחירים</th>
+          <td data-h="היום">לכל לקוח מחיר אחר, ולכן אי אפשר לפרסם מחירון.</td>
+          <td data-h="עם Prilabo">כל לקוח רואה רק את המוצרים והמחירים שקבעתם לו.</td></tr>
+      </tbody>
+    </table>
+    <p class="source">אלה יעדים, לא תוצאות שנמדדו. הזמנים בעמודה "היום" הם הערכה של בעלת קליניקה אחת, לקוחה של ספק קוסמטיקה.</p>
+  </div>
+</section>
+
+<section id="how" class="tight-top">
+  <div class="wrap">
+    <h2>איך זה עובד</h2>
+    <ol class="steps">
+      <li class="step has-fig">
+        <div class="step-text">
+          <h3>הלקוח ממלא שאלון הצטרפות</h3>
+          <p>הוא נכנס דרך קישור ההצטרפות שלכם. המערכת בודקת את הפרטים, מונעת כפילות ומוסיפה סיכום AI והמלצת ליין.</p>
+        </div>
+        <figure>
+          <div class="ui" role="img" aria-label="שאלון ההצטרפות, ממולא לדוגמה: שם העסק, תחום התמחות, צפי הזמנה חודשי וכפתור לשליחת הפרטים."><div aria-hidden="true" style="display:contents"><div class="card">
+            <span class="t">בקשת הצטרפות לפורטל ההזמנות של ורדמור</span>
+            <span class="fld"><b>שם העסק</b><i>קליניקת נועם</i></span>
+            <span class="fld"><b>תחום התמחות מרכזי</b><i>טיפולי פנים</i></span>
+            <span class="fld"><span class="row"><b style="font-weight:500">צפי הזמנה חודשי</b><span class="mut">רשות</span></span><i>כ-200 יחידות</i></span>
+            <span class="b">שליחת פרטים לבדיקת התאמה</span>
+          </div></div></div>
+        </figure>
+      </li>
+      <li class="step has-fig">
+        <div class="step-text">
+          <h3>אתם קוראים את הסיכום ומאשרים</h3>
+          <p>אחרי שיחת אישור קצרה אתם קובעים ללקוח מחיר לכל מוצר ולוחצים "אישור הלקוח". הלקוח מקבל מייל עם קישור לכניסה.</p>
+        </div>
+        <figure>
+          <div class="ui" role="img" aria-label="בקשה של לקוח לדוגמה אצל הספק: פרטי העסק, סיכום AI עם ליין מומלץ, והכפתורים &quot;אישור הלקוח&quot; ו&quot;דחיית הבקשה&quot;."><div aria-hidden="true" style="display:contents"><div class="card">
+            <span class="row"><strong style="font-size:1.125rem">קליניקת נועם</strong><span class="wait">ממתינה</span></span>
+            <span class="row"><span class="mut">התמחות</span><span>טיפולי פנים</span></span>
+            <span class="row"><span class="mut">בקשת פגישה</span><span>כן</span></span>
+            <span class="ai"><span class="mut">סיכום AI</span><span>בקשת הצטרפות של עסק המתמחה בטיפולי פנים. ליין הטיפול תואם את תחום ההתמחות.</span><span class="tag">ליין מומלץ: טיפול</span></span>
+            <span class="row"><span class="b p" style="flex:1">אישור הלקוח</span><span class="b o" style="flex:1">דחיית הבקשה</span></span>
+          </div></div></div>
+        </figure>
+      </li>
+      <li class="step has-fig">
+        <div class="step-text">
+          <h3>הלקוח מזמין בעצמו</h3>
+          <p>הוא נכנס עם כתובת המייל וקוד חד-פעמי, בלי סיסמה. בהזמנה הראשונה הוא מעלה את קובץ הלוגו, והקובץ נשמר להזמנות הבאות.</p>
+          <p>הזמנה חוזרת ממלאת את הכמויות מהזמנה קודמת, ואפשר להוסיף הערה לכל הזמנה. כשאתם מאשרים, הלקוח מקבל מייל. כל הזמנה אפשר להוריד כ-PDF.</p>
+        </div>
+        <figure>
+          <div class="ui" role="img" aria-label="הקטלוג של לקוח לדוגמה: שלושה מוצרים שהלוגו שלו מודפס עליהם, המחיר שנקבע לו והכמות שבחר. מתחת הסכום להזמנה והכפתור &quot;שליחת הזמנה&quot;."><div aria-hidden="true" style="display:contents"><div class="cat"><span class="prod"><span class="im"><img src="img/pack_serum.webp" width="194" height="576" alt="" loading="lazy" decoding="async"></span><strong>סרום ויטמין C</strong><span><span class="num">89.00 ₪</span> <span class="mut">ליחידה</span></span><span class="qty"><span>+</span><span>15</span><span>−</span></span></span><span class="prod"><span class="im"><img src="img/pack_cream.webp" width="436" height="405" alt="" loading="lazy" decoding="async" class="wide"></span><strong>קרם לחות יום</strong><span><span class="num">68.00 ₪</span> <span class="mut">ליחידה</span></span><span class="qty"><span>+</span><span>10</span><span>−</span></span></span><span class="prod"><span class="im"><img src="img/pack_gel.webp" width="237" height="572" alt="" loading="lazy" decoding="async"></span><strong>ג'ל ניקוי עדין</strong><span><span class="num">42.00 ₪</span> <span class="mut">ליחידה</span></span><span class="qty"><span>+</span><span>20</span><span>−</span></span></span></div>
+            <span class="sum"><span><span class="mut">סה"כ להזמנה</span><br><b class="num">2,855.00 ₪</b></span><span class="b">שליחת הזמנה</span></span></div></div>
+        </figure>
+      </li>
+    </ol>
+    <p class="mid-cta"><a class="cta plum" href="https://prilabo.app/demo">לתיאום הדגמה</a></p>
+  </div>
+</section>
+
+<section id="overview" class="tight-top">
+  <div class="wrap">
+    <h2>מה מחכה לאישור, ומי עוד לא שילם</h2>
+    <p class="sub">בלשונית "סקירה" רואים כמה הזמנות מחכות, מי עוד לא שילם, כמה, וממתי. באותו מסך מופיעים גם הסכומים לפי תקופה, לפי לקוח ולפי מוצר, בש"ח ולפני מע"מ.</p>
+    <figure class="overview-fig">
+      <div class="ui ov" role="img" aria-label="לשונית &quot;סקירה&quot;: שתי הזמנות ממתינות לאישור, אחת אושרה ושתיים בהדפסה ואריזה. מתחת הלקוחות שעוד לא שילמו: מספר ההזמנות, ההזמנה הישנה ביותר והסכום."><div aria-hidden="true" style="display:contents"><span class="tiles"><span class="tile"><b>2</b>ממתינות לאישור</span><span class="tile"><b>1</b>אושרו</span><span class="tile"><b>2</b>בהדפסה ואריזה</span></span>
+        <span class="debts">
+          <span class="mut hd"><span>לקוח</span><span>הזמנות שלא שולמו</span><span>ההזמנה הישנה ביותר</span><span>סכום</span></span>
+          <span><strong>סטודיו אלה לטיפוח</strong><span>2<span class="un"> הזמנות</span></span><span><span class="un">מ-</span>13.12.2026</span><span class="num">3,056.40 ₪</span></span>
+          <span><strong>מכון היופי דקל</strong><span>2<span class="un"> הזמנות</span></span><span><span class="un">מ-</span>17.11.2026</span><span class="num">2,592.00 ₪</span></span>
+          <span><strong>קליניקת שקד</strong><span>1<span class="un"> הזמנה</span></span><span><span class="un">מ-</span>27.12.2026</span><span class="num">1,990.00 ₪</span></span>
+        </span></div></div>
+      <figcaption>הציורים בדף הם לפי מסכי המערכת, עם נתוני הדגמה. תמונות המוצרים הן הדמיה.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="yours" class="soft">
+  <div class="wrap">
+    <h2>מה נשאר בידיים שלכם</h2>
+    <ul class="nots">
+      <li><b>ההחלטה מי נכנס</b> <span>לקוח רואה את הקטלוג רק אחרי שאישרתם אותו. ה-AI מסכם ומציע ליין, ואתם מחליטים.</span></li>
+      <li><b>המחיר</b> <span>אתם קובעים אילו מוצרים כל לקוח רואה, ובאיזה מחיר.</span></li>
+      <li><b>סטטוס ההזמנה</b> <span>אתם מעדכנים והלקוח רואה: ממתינה לאישור, אושרה, בהדפסה ואריזה, סופקה.</span></li>
+      <li><b>התשלום</b> <span>מתאמים אותו עם הלקוח בטלפון, אחרי אישור ההזמנה. המערכת לא מעבירה כסף.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="wrap">
+    <h2>שאלות לפני שמתחילים</h2>
+    <dl class="qa">
+      <div><dt>כמה זה עולה?</dt><dd>דמי הקמה חד-פעמיים ותשלום חודשי, לפי מספר הלקוחות הפעילים שלכם. את הסכומים תקבלו כבר בשיחה הראשונה.</dd></div>
+      <div><dt>יש תקופת התחייבות?</dt><dd>אין. מבטלים בהודעה של חודש מראש. דמי ההקמה לא מוחזרים.</dd></div>
+      <div><dt>למה לא חנות אינטרנט רגילה?</dt><dd>בחנות פתוחה כל מבקר רואה את אותם מוצרים ומחירים. ב-Prilabo נכנסים רק לקוחות שאישרתם, וכל אחד רואה את המחירים שלו.</dd></div>
+      <div><dt>מי מקים את המערכת?</dt><dd>אנחנו מגדירים לכם את הלוגו, הצבעים, הליינים והמוצרים הראשונים. משם אתם מנהלים את המוצרים, המחירים, הלקוחות וההזמנות. ליין חדש אנחנו מוסיפים לבקשתכם. זמן ההקמה תלוי במספר הליינים ובתהליך האישור שלכם, ונעריך אותו אחרי ההדגמה.</dd></div>
+      <div><dt>ספקים אחרים רואים את הנתונים שלי?</dt><dd>לא. כל ספק רואה רק את הלקוחות, המחירים וההזמנות שלו.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="dark cta-sec" id="demo">
+  <div class="wrap">
+    <h2>רוצים לראות את זה על הליינים שלכם?</h2>
+    <p class="sub">ההדגמה נמשכת 20 דקות. השאירו שם, שם העסק, מייל וטלפון, ונחזור אליכם במייל בתוך 2 ימי עסקים לתיאום מועד.</p>
+    <a class="cta" href="https://prilabo.app/demo">לתיאום הדגמה</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Prilabo, מערכת הזמנות סגורה לספקי מיתוג פרטי</span>
+    <button type="button" class="footer-a11y" id="footer-a11y">הצהרת נגישות</button>
+    <a href="https://prilabo.app/privacy">מדיניות פרטיות</a>
+    <span>נבנה על ידי לירן דהן</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var items = Array.prototype.slice.call(document.querySelectorAll(".rv"));
+    function showAll() { items.forEach(function (el) { el.classList.add("in"); }); }
+    if (!root.classList.contains("motion") || !("IntersectionObserver" in window)) { showAll(); return; }
+
+    // Entry sequence: the hero runs once on load.
+    var hero = items.filter(function (el) { return el.closest(".hero"); });
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      hero.forEach(function (el) { el.classList.add("in"); });
+    }); });
+
+    // Sections appear on scroll.
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    items.forEach(function (el) { if (hero.indexOf(el) === -1) io.observe(el); });
+  })();
+</script>
+
+<button class="a11y-fab" type="button" id="a11y-fab" aria-label="תפריט נגישות" aria-expanded="false" aria-controls="a11y-panel">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5"/><path d="M12 10v5"/><path d="M8.5 21l3.5-6 3.5 6"/></svg>
+</button>
+<div class="a11y-panel" id="a11y-panel" role="dialog" aria-modal="false" aria-labelledby="a11y-title" hidden>
+  <div class="a11y-view" id="a11y-view-tools">
+    <div class="a11y-head">
+      <h2 id="a11y-title" tabindex="-1">התאמות נגישות</h2>
+      <button class="a11y-close" type="button" aria-label="סגירה של תפריט הנגישות">סגירה</button>
+    </div>
+    <p class="a11y-hint">לחצו על כלי כדי להפעיל או לכבות אותו. ההגדרות לא נשמרות ויתאפסו בטעינה מחדש של הדף.</p>
+    <ul class="a11y-tools">
+      <li><button type="button" aria-pressed="false" data-a11y="a11y-big">הגדלת טקסט<span class="st" aria-hidden="true">פעיל</span></button></li>
+      <li><button type="button" aria-pressed="false" data-a11y="a11y-contrast">ניגודיות גבוהה<span class="st" aria-hidden="true">פעיל</span></button></li>
+      <li><button type="button" aria-pressed="false" data-a11y="a11y-still">עצירת אנימציות<span class="st" aria-hidden="true">פעיל</span></button></li>
+      <li><button type="button" aria-pressed="false" data-a11y="a11y-links">הדגשת קישורים<span class="st" aria-hidden="true">פעיל</span></button></li>
+      <li><button type="button" aria-pressed="false" data-a11y="a11y-font">גופן קריא<span class="st" aria-hidden="true">פעיל</span></button></li>
+      <li><button type="button" class="a11y-reset" id="a11y-reset">איפוס כל ההתאמות</button></li>
+    </ul>
+    <button type="button" class="a11y-linkbtn a11y-to-statement" id="a11y-to-statement">הצהרת נגישות</button>
+  </div>
+  <div class="a11y-view a11y-statement" id="a11y-view-statement" hidden>
+    <div class="a11y-head">
+      <h2 id="a11y-statement-title" tabindex="-1">הצהרת נגישות</h2>
+      <button class="a11y-close" type="button" aria-label="סגירה של הצהרת הנגישות">סגירה</button>
+    </div>
+    <button type="button" class="a11y-linkbtn a11y-back" id="a11y-back">חזרה להתאמות נגישות</button>
+    <h3>מה הונגש</h3>
+    <p>הדף הונגש בהתאם להנחיות WCAG ברמה AA, בשש בדיקות מרכזיות, ונבדק בדפדפן ובניווט מקלדת. מה שתוקן ונבדק בפועל:</p>
+    <ul>
+      <li>ניגודיות: צבעי הטקסט והכפתורים הוכהו או הובהרו כך שיעמדו ביחס ניגודיות של <span dir="ltr">4.5:1</span> לפחות.</li>
+      <li>תצוגה בהגדלה ובמסך צר: ברוחב <span dir="ltr">320</span> פיקסלים אין טקסט חתוך, גם כשהגדלת הטקסט פעילה.</li>
+      <li>לכל צילום מסך יש טקסט חלופי.</li>
+      <li>תפריט נגישות בפינה השמאלית התחתונה: הגדלת טקסט, ניגודיות גבוהה, עצירת אנימציות, הדגשת קישורים, גופן קריא ואיפוס. התפריט נפתח ונסגר במקלדת, ומקש Esc סוגר אותו.</li>
+      <li>נבדקו ונמצאו תקינים: ניווט במקלדת ומבנה הכותרות.</li>
+    </ul>
+    <h3>מה עדיין לא נגיש</h3>
+    <ul>
+      <li>בטלפון צר עם הגדלת טקסט פעילה, כפתור הנגישות וכפתור הצ'אט עלולים לכסות חלק מהתוכן. גלילה חושפת אותו.</li>
+      <li>חלון הצ'אט הוא של ספק חיצוני (Botpress), והנגישות של תוכן השיחה לא נבדקה.</li>
+    </ul>
+    <h3>אחראי נגישות</h3>
+    <p>נתקלתם בבעיית נגישות? פנו אל <span dir="ltr">Liran Dahan</span> במייל <a href="mailto:lirandahan7703@gmail.com" dir="ltr">lirandahan7703@gmail.com</a>.</p>
+    <p class="note">ההצהרה עודכנה בתאריך <span dir="ltr">29.12.2026</span>.</p>
+  </div>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var fab = document.getElementById("a11y-fab");
+    var panel = document.getElementById("a11y-panel");
+    var tools = panel.querySelectorAll("[data-a11y]");
+    var viewTools = document.getElementById("a11y-view-tools");
+    var viewStatement = document.getElementById("a11y-view-statement");
+    var opener = fab; // element that opened the panel; focus returns here on close
+
+    function showView(name) {
+      var statement = name === "statement";
+      viewTools.hidden = statement;
+      viewStatement.hidden = !statement;
+      panel.setAttribute("aria-labelledby", statement ? "a11y-statement-title" : "a11y-title");
+      panel.scrollTop = 0;
+    }
+    function openPanel(view, from) {
+      opener = from;
+      showView(view);
+      panel.hidden = false;
+      fab.setAttribute("aria-expanded", "true");
+      if (view === "statement") document.getElementById("a11y-statement-title").focus();
+      else tools[0].focus();
+    }
+    function closePanel(focusTarget) {
+      panel.hidden = true;
+      fab.setAttribute("aria-expanded", "false");
+      focusTarget.focus();
+    }
+    fab.addEventListener("click", function () {
+      if (panel.hidden) openPanel("tools", fab); else closePanel(fab);
+    });
+    panel.querySelectorAll(".a11y-close").forEach(function (btn) {
+      btn.addEventListener("click", function () { closePanel(opener); });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !panel.hidden) { e.preventDefault(); closePanel(opener); }
+    });
+    document.getElementById("a11y-to-statement").addEventListener("click", function () {
+      showView("statement"); document.getElementById("a11y-statement-title").focus();
+    });
+    var footerBtn = document.getElementById("footer-a11y");
+    footerBtn.addEventListener("click", function () { openPanel("statement", footerBtn); });
+    document.getElementById("a11y-back").addEventListener("click", function () {
+      showView("tools"); document.getElementById("a11y-title").focus();
+    });
+
+    tools.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var cls = btn.getAttribute("data-a11y");
+        var on = root.classList.toggle(cls);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        if (cls === "a11y-still" && on) {
+          document.querySelectorAll(".rv").forEach(function (el) { el.classList.add("in"); });
+        }
+      });
+    });
+
+    document.getElementById("a11y-reset").addEventListener("click", function () {
+      tools.forEach(function (btn) {
+        root.classList.remove(btn.getAttribute("data-a11y"));
+        btn.setAttribute("aria-pressed", "false");
+      });
+    });
+  })();
+</script>
+
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js" defer></script>
+<script src="https://files.bpcontent.cloud/2026/10/21/17/20261021171532-TE1L9U6C.js" defer></script>
+</body>
+</html>

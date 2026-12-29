@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.prilabo.app/sitemap.xml
