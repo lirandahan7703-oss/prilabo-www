@@ -622,5 +622,25 @@
 
 <script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js" defer></script>
 <script src="https://files.bpcontent.cloud/2026/10/21/17/20261021171532-TE1L9U6C.js" defer></script>
+<script>
+  /* כפתור הצ'אט של Botpress: שם לקורא מסך, ופתיחה ב-Enter וברווח */
+  (function () {
+    var tries = 0;
+    var timer = setInterval(function () {
+      var host = document.getElementById("fab-root");
+      var fab = host && host.shadowRoot && host.shadowRoot.querySelector(".bpFabWrapper");
+      if (!fab && ++tries < 60) { return; }
+      clearInterval(timer);
+      if (!fab) { return; }
+      fab.setAttribute("role", "button");
+      fab.setAttribute("aria-label", "פתיחת הצ'אט");
+      fab.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" && e.key !== " ") { return; }
+        e.preventDefault();
+        if (window.botpress && window.botpress.open) { window.botpress.open(); }
+      });
+    }, 500);
+  })();
+</script>
 </body>
 </html>
